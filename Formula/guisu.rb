@@ -1,19 +1,19 @@
 class Guisu < Formula
   desc "CLI for guisu dotfile manager"
   homepage "https://github.com/YvanY0/guisu"
-  version "0.3.4"
+  version "0.4.0"
   if OS.mac? && Hardware::CPU.arm?
-    url "https://github.com/YvanY0/guisu/releases/download/v0.3.4/guisu-aarch64-apple-darwin.tar.xz"
-    sha256 "52b56e086c19afc1222bca9c209956c0b4115346c278da9952ae449e0e659b62"
+    url "https://github.com/YvanY0/guisu/releases/download/v0.4.0/guisu-aarch64-apple-darwin.tar.xz"
+    sha256 "21bf01c0755b38f9820e63fad8d1a40b38cecb5f7407ea88e19a820e16643a8d"
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/YvanY0/guisu/releases/download/v0.3.4/guisu-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "6dd9d685562146bdff90cfd8c0cb595309931a900f796ac556106f9df99abef4"
+      url "https://github.com/YvanY0/guisu/releases/download/v0.4.0/guisu-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "ad0270b7e1066a1950672a7610d76ddc520c386f56f794aade071554d877c54f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/YvanY0/guisu/releases/download/v0.3.4/guisu-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "a211253258ca820f0e3021554893f8d5e359fc545e89473f9cc5b0141ca3105b"
+      url "https://github.com/YvanY0/guisu/releases/download/v0.4.0/guisu-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "5af0874470897c9425a8f2e4ea279921e73e5b312f6b209be9901f3346d489a4"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
